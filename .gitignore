@@ -1,0 +1,7 @@
+*.mv.db
+*.trace.db
+*.lock.db
+*.class
+.idea/
+.vscode/
+out/
